@@ -10,88 +10,102 @@
     <link rel="shortcut icon" href="bilder/ndunkel.svg" type="image/x-icon">
     
     <link rel="stylesheet" href="css/style.css" />
-    
-    <style>
-
-        /* html, body {
-            cursor: url('bilder/cursor.svg'), auto;
-        }
-        
-        a, img, video {
-            cursor: url('bilder/cursor.svg'), pointer;
-        } */
-
-        * {
-            cursor: url('/bilder/cursor.svg') 16 16;
-        }
-
-        img:hover {
-        border: 2px solid #000000;
-        }
-
-    </style>
-
 </head>
 
 <body>
+
     <!-- HEADER -->
-    <div class="nav">
-        <a href="index.html">
-          <img class="icon" src="bilder/n.svg" alt="">
-        </a>
-
-        <div>
-          <a href="index.html">About Me</a>
-        </div>
-        <div>
-            <a href="neo.html">Eng/De</a>
-        </div>
-        <!-- <div>
-            <a href="neo.html">@Neo</a>
-        </div> -->
-            <a href="index.html">
-                <img class="icon" src="bilder/at.svg" alt="">
-            </a>
+    <header class="site-header">
+      <nav class="header-left">
+        <a href="about.html">About</a>
+      </nav>
   
-        <img class="icon" src="bilder/instaicon.svg" alt="">
-    </div>
+      <img src="bilder/n.svg" alt="" class="brand-logo">
+  
+      <div class="header-right">
+        <a href="contact.html">Contact</a>
+      </div>
+    </header>
 
-    <!-- Bilder -->
-    <div class="bild-raster">
-        <a href="paris1.html">
-            <img class="image" src="bilder/indexhtml/parisblau.webp" alt="">
-        </a>
-        <a href="">
-            <img class="image" src="bilder/indexhtml/coverlondon.webp" alt="">
-        </a>
-        <a href="">
-            <img class="image" src="bilder/indexhtml/Bauhaus.webp" alt="">
-        </a>
-    </div>
+    <!-- SCROLL INDIKATOR -->
+    <button type="button" class="scroll-pfeil" onclick="document.querySelector('main').scrollIntoView({ behavior: 'smooth' })" aria-label="Nach unten scrollen">
+        ↓
+    </button>
+  
+    <!-- PLATZHALTER -->
+    <div class="hero-spacer"></div>
 
-    <div class="bild-raster">
-        <a href="">
-            <img class="image3" src="bilder/raumtypo.webp" alt="">
-        </a>
-        <a href="">
-            <img class="image3" src="bilder/indexhtml/prepress.webp" alt="">
-        </a>
-        <a href="">
-            <img class="image3" src="bilder/schrift.svg" alt="">
-        </a>
-    </div>
+    <!-- BILDER -->
+    <main class="grid-home">
 
-    <div class="bild-raster">
-        <video class="image3" loop autoplay muted> <source src="bilder/Marseiler_Neo2.mp4"> </video>
-
-        <video class="image5" loop autoplay muted> <source src="bilder/MAK26_Marseiler_Neo_Animation.mp4"> </video>
-
-        <img src="bilder/walkman.svg" alt="" class="image4">
-    </div>
-
-    <div class="bild-raster">
-        <a href="bildlayout.html">
-            <img class="image3" src="bilder/24stunden.webp" alt="">
+        <!-- 01 BLICKWECHSEL -->
+        <a href="blickwechsel/blickwechsel-bilder.html" class="projekt-karte" >
+            <img src="bilder/blickwechsel/homepage.webp" alt="01 BLICKWECHSEL">
         </a>
-    </div>
+
+        <!-- 02 TECHILLU -->
+        <a href="techillu/techillu-bilder.html" class="projekt-karte">
+          <img src="bilder/technischeillustration/homepage.webp" alt="02 TECHILLU">
+        </a>
+
+        <!-- 03 RAUM (ZWEI SPALTEN)-->
+        <a href="raum/raum-bilder.html" class="projekt-karte gross">
+          <img src="bilder/raum/homepage.webp" alt="03 RAUM">
+        </a>
+
+        <!-- 04 LONDON -->
+        <a href="london/london-bilder.html" class="projekt-karte">
+          <img src="bilder/london/homepage.webp" alt="04 LONDON">
+        </a>
+      
+        <!-- 05 MAK -->
+        <a href="mak/mak-bilder.html" class="projekt-karte">
+            <video class="image7" loop autoplay muted> <source src="../bilder/master/02.mp4"> </video>
+        </a>
+
+        <!-- 06 SCHRIFTGESTALTUNG -->
+        <a href="schriftgestaltung/schriftgestaltung-bilder.html" class="projekt-karte">
+          <img src="bilder/schriftgestaltung/homepage.webp" alt="06 SCHRIFTGESTALTUNG">
+        </a>
+
+        <!-- 07 FOTO-LAYOUT -->
+        <a href="fotolayout/folay-bilder.html" class="projekt-karte">
+          <img src="bilder/folay/06.webp" alt="07 FOTO-LAYOUT">
+        </a>
+
+        <!-- 08 PARIS -->
+        <a href="paris/paris-bilder.html" class="projekt-karte">
+          <img src="bilder/paris/homepage.webp" alt="08 PARIS">
+        </a>
+
+        <!-- 09 PREPRESS -->
+        <a href="prepress/prepress-bilder.html" class="projekt-karte">
+          <img src="bilder/prepress/homepage.webp" alt="09 PREPRESS">
+        </a>
+
+        <!-- 10 LUTZ -->
+        <a href="lutz/lutz-bilder.html" class="projekt-karte">
+          <img src="bilder/lutzwochen/homepage.webp" alt="10 LUTZ">
+        </a>
+
+        <!-- 11 STUEHLE -->
+        <a href="stuehle/stuehle-bilder.html" class="projekt-karte">
+          <img src="bilder/stuehle/homepage.webp" alt="11 STUEHLE">
+        </a>
+
+        <!-- IMPRESSUM -->
+        <p class="autor" >
+            Photography: Neo Marseiler <br>
+            Design: Neo Marseiler <br>
+        </p>
+        
+        <p class="credits" >
+            <br>
+            © 2026 Fachklasse Grafik Luzern
+        </p>
+
+      </main>
+
+</body>
+
 </html>
