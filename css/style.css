@@ -360,9 +360,15 @@ p {
         grid-template-columns: repeat(12, 1fr);
         align-items: start;
         grid-template-areas:
-            "textbig textbig textbig textbig textbig textbig textbig textbig image8 image8 image8 image8"
+            "textbig textbig textbig textbig textbig textbig textbig textbig portrait portrait portrait portrait"
             "titelsmall titelsmall titelsmall titelsmall titelsmall titelsmall titelsmall titelsmall image8 image8 image8 image8"
        
+    }
+        .portrait {
+        display: block; 
+        width: 70%;
+        grid-area: portrait;
+        margin-left: 60px;
     }
 
     .language {
@@ -387,6 +393,8 @@ p {
         grid-template-columns: repeat(2, 1fr);
         gap: 15px;
     }
+
+
 
     /* BLICKWECHSEL RASTER */
     /* BLICKWECHSEL RASTER */
@@ -429,6 +437,15 @@ p {
         margin-top: 100px;
         margin-bottom: 100px;
       }
+
+      .blickwechsel-raster .zeitung {
+        grid-column: 2 / span 4;
+        width: 100%;
+        height: auto;
+        justify-self: center;
+        margin-top: 100px;
+        margin-bottom: 100px;
+    }
       
       /* ZWEI BILDER */
       .blickwechsel-raster .halb {
