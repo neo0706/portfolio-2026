@@ -534,9 +534,9 @@ textarea.mein-textfeld {
 
     .portrait {
         display: block;
-        width: 70%;
+        width: 60%;
         grid-area: portrait;
-        margin-left: 60px;
+        margin-left: 90px;
         margin-top: 60px;
     }
 
