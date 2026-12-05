@@ -369,6 +369,7 @@ p {
         width: 70%;
         grid-area: portrait;
         margin-left: 60px;
+        margin-top: 60px;
     }
 
     .language {
